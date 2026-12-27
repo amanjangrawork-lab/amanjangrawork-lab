@@ -94,12 +94,17 @@
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=amanjangrawork-lab&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Aman Jangra's GitHub stats" height="170" />
-  <img src="https://streak-stats.demolab.com?user=amanjangrawork-lab&theme=github-dark-blue&hide_border=true" alt="Aman Jangra's GitHub streak" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amanjangrawork-lab&theme=github_dark" alt="Aman Jangra's profile details" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=amanjangrawork-lab&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top languages" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amanjangrawork-lab&theme=github_dark" alt="Aman Jangra's GitHub stats" height="180" />
+  <img src="https://streak-stats.demolab.com?user=amanjangrawork-lab&theme=github-dark-blue&hide_border=true" alt="Aman Jangra's GitHub streak" height="180" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amanjangrawork-lab&theme=github_dark" alt="Top languages by repo" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amanjangrawork-lab&theme=github_dark" alt="Top languages by commit" height="180" />
 </div>
 
 ---
@@ -115,4 +120,5 @@
 <div align="center">
   <sub>Built by Aman Jangra — always learning, always building.</sub>
 </div>
+
 
