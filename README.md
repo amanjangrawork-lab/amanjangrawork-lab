@@ -98,13 +98,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amanjangrawork-lab&theme=github_dark" alt="Aman Jangra's GitHub stats" height="180" />
   <img src="https://streak-stats.demolab.com?user=amanjangrawork-lab&theme=github-dark-blue&hide_border=true" alt="Aman Jangra's GitHub streak" height="180" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amanjangrawork-lab&theme=github_dark" alt="Top languages by repo" height="180" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amanjangrawork-lab&theme=github_dark" alt="Top languages by commit" height="180" />
 </div>
 
 ---
@@ -120,5 +114,6 @@
 <div align="center">
   <sub>Built by Aman Jangra — always learning, always building.</sub>
 </div>
+
 
 
