@@ -94,12 +94,12 @@
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amanjangrawork-lab&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Aman Jangra's GitHub stats" height="170" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=amanjangrawork-lab&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Aman Jangra's GitHub stats" height="170" />
   <img src="https://streak-stats.demolab.com?user=amanjangrawork-lab&theme=github-dark-blue&hide_border=true" alt="Aman Jangra's GitHub streak" height="170" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanjangrawork-lab&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" height="170" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=amanjangrawork-lab&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top languages" height="170" />
 </div>
 
 ---
@@ -115,3 +115,4 @@
 <div align="center">
   <sub>Built by Aman Jangra — always learning, always building.</sub>
 </div>
+
