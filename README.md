@@ -94,12 +94,10 @@
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amanjangrawork-lab&theme=github_dark" alt="Aman Jangra's profile details" width="100%" />
+  <img src="https://raw.githubusercontent.com/amanjangrawork-lab/amanjangrawork-lab/output/stats.svg" alt="Aman Jangra's GitHub stats" width="100%" />
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=amanjangrawork-lab&theme=github-dark-blue&hide_border=true" alt="Aman Jangra's GitHub streak" height="180" />
-</div>
+<sub align="center">Auto-updated daily (current/longest streak + total contributions per year, Jan 1–Dec 31).</sub>
 
 ---
 
@@ -114,6 +112,7 @@
 <div align="center">
   <sub>Built by Aman Jangra — always learning, always building.</sub>
 </div>
+
 
 
 
