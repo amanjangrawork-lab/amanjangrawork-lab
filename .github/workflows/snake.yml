@@ -27,6 +27,9 @@ jobs:
       - name: Generate stats card
         run: python scripts/generate_stats.py
 
+      - name: Generate contribution graph
+        run: python scripts/generate_graph.py
+
       - name: Publish generated assets
         uses: crazy-max/ghaction-github-pages@v4
         with:

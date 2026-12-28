@@ -78,7 +78,7 @@
 ## Contribution Activity
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/58A6FF/amanjangrawork-lab" alt="Aman Jangra's GitHub contribution chart" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/contribution-graph.svg" alt="Aman Jangra's GitHub contribution chart" width="100%" />
 </div>
 
 <div align="center">
