@@ -4,7 +4,7 @@ import subprocess
 import sys
 
 README = "README.md"
-BASE = "https://raw.githubusercontent.com/amanjangrawork-lab/amanjangrawork-lab/output/"
+BASE = "https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/"
 ASSETS = {
     "stats.svg": "dist/stats.svg",
     "github-snake-dark.svg": "dist/github-snake-dark.svg",
@@ -37,3 +37,4 @@ if content != original:
     print("Updated cache-busting versions in README")
 else:
     print("No cache version changes")
+

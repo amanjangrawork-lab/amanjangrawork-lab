@@ -83,9 +83,15 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amanjangrawork-lab/amanjangrawork-lab/output/github-snake-dark.svg?v=cfa44ebaf9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amanjangrawork-lab/amanjangrawork-lab/output/github-snake.svg?v=5c7bfdebae" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/amanjangrawork-lab/amanjangrawork-lab/output/github-snake-dark.svg?v=cfa44ebaf9" />
+<<<<<<< HEAD
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/github-snake-dark.svg?v=cfa44ebaf9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/github-snake.svg?v=5c7bfdebae" />
+    <img alt="GitHub contribution snake animation" src="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/github-snake-dark.svg?v=cfa44ebaf9" />
+=======
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/github-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/github-snake-dark.svg" />
+>>>>>>> 136017d (Serve generated assets via jsDelivr for faster cache refresh)
   </picture>
 </div>
 
@@ -94,7 +100,11 @@
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/amanjangrawork-lab/amanjangrawork-lab/output/stats.svg?v=9ecb703ea6" alt="Aman Jangra's GitHub stats" width="100%" />
+<<<<<<< HEAD
+  <img src="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/stats.svg?v=9ecb703ea6" alt="Aman Jangra's GitHub stats" width="100%" />
+=======
+  <img src="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/stats.svg" alt="Aman Jangra's GitHub stats" width="100%" />
+>>>>>>> 136017d (Serve generated assets via jsDelivr for faster cache refresh)
 </div>
 
 <sub align="center">Auto-updated daily (current/longest streak + total contributions per year, Jan 1–Dec 31).</sub>
@@ -112,6 +122,8 @@
 <div align="center">
   <sub>Built by Aman Jangra — always learning, always building.</sub>
 </div>
+
+
 
 
 
