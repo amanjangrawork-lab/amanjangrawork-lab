@@ -94,7 +94,7 @@
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/stats.svg?v=7186bbe015" alt="Aman Jangra's GitHub stats" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/stats.svg?v=59eb35b3eb" alt="Aman Jangra's GitHub stats" width="100%" />
 </div>
 
 <sub align="center">Auto-updated every 3 hours (current/longest streak + total contributions per year, Jan 1–Dec 31).</sub>
