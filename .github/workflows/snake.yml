@@ -38,5 +38,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Purge jsDelivr cache
+        run: |
+          for f in stats.svg contribution-graph.svg github-snake.svg github-snake-dark.svg; do
+            curl -fsS "https://purge.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/$f"
+          done
+
       - name: Bust README image cache when assets change
         run: python scripts/cache_bust.py
