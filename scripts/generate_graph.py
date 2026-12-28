@@ -38,15 +38,34 @@ def fetch_days():
     }
     """
     now = datetime.datetime.now(datetime.timezone.utc)
-    start = now - datetime.timedelta(days=400)
-    data = graphql(q, {"login": USERNAME, "from": start.strftime("%Y-%m-%dT00:00:00Z"), "to": now.strftime("%Y-%m-%dT23:59:59Z")})
-    if data and not data.get("errors") and data.get("data", {}).get("user"):
-        days = {}
-        for w in data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]:
-            for d in w["contributionDays"]:
-                days[d["date"]] = d["contributionCount"]
-        return days
-    raise RuntimeError("GitHub GraphQL API unavailable")
+    start = now - datetime.timedelta(days=365)
+    try:
+        data = graphql(q, {"login": USERNAME, "from": start.strftime("%Y-%m-%dT00:00:00Z"), "to": now.strftime("%Y-%m-%dT23:59:59Z")})
+        if data and not data.get("errors") and data.get("data", {}).get("user"):
+            days = {}
+            for w in data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]:
+                for d in w["contributionDays"]:
+                    days[d["date"]] = d["contributionCount"]
+            if days:
+                return days
+    except Exception as e:
+        print(f"GitHub GraphQL fetch failed: {e}", file=sys.stderr)
+
+    # Fallback: public contributions API
+    url = f"https://github-contributions-api.jogruber.de/v4/{USERNAME}?y=all"
+    req = urllib.request.Request(url, headers={"User-Agent": "profile-stats-generator"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        payload = json.loads(r.read().decode("utf-8"))
+    days = {}
+    contribs = payload.get("contributions", [])
+    if isinstance(contribs, list):
+        for d in contribs:
+            days[d["date"]] = int(d.get("count", 0))
+    elif isinstance(contribs, dict):
+        for arr in contribs.values():
+            for d in arr:
+                days[d["date"]] = int(d.get("count", 0))
+    return days
 
 
 def make_graph(days):
