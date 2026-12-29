@@ -7,7 +7,6 @@ README = "README.md"
 BASE = "https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/"
 ASSETS = {
     "stats.svg": "dist/stats.svg",
-    "contribution-graph.svg": "dist/contribution-graph.svg",
     "github-snake-dark.svg": "dist/github-snake-dark.svg",
     "github-snake.svg": "dist/github-snake.svg",
 }
