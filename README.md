@@ -28,53 +28,6 @@
 
 ---
 
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Lite Wallpaper</h3>
-      <p align="center">
-        <a href="https://github.com/amanjangrawork-lab/lite-wallpaper">
-          <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github" alt="Lite Wallpaper repo" />
-        </a>
-      </p>
-      <p>Ultra-lightweight, zero-copy native Windows live wallpaper engine built in pure Rust, Direct3D 11, and Media Foundation.</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">ReelCount</h3>
-      <p align="center">
-        <a href="https://github.com/amanjangrawork-lab/reelcount">
-          <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github" alt="ReelCount repo" />
-        </a>
-      </p>
-      <p>Privacy-first Android app that counts Reels/Shorts scrolls via Accessibility Service and optionally blocks at a daily limit. No internet, no analytics.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Aarogya</h3>
-      <p align="center">
-        <a href="https://github.com/amanjangrawork-lab/aarogya">
-          <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github" alt="Aarogya repo" />
-        </a>
-      </p>
-      <p>Trust-gated AI health copilot — OCR to timeline with visible uncertainty, 3D scroll experience, ABDM-ready FHIR.</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">Smart City Nav System</h3>
-      <p align="center">
-        <a href="https://github.com/amanjangrawork-lab/smart-city-nav-system">
-          <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github" alt="Smart City Nav System repo" />
-        </a>
-      </p>
-      <p>3D scroll-animated smart-city navigation map for Haryana: 20 cities, 30 links, live traffic, browser-side Dijkstra router.</p>
-    </td>
-  </tr>
-</table>
-
----
-
 ## Contribution Activity
 
 <div align="center">
