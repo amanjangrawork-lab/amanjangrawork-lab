@@ -78,10 +78,6 @@
 ## Contribution Activity
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/contribution-graph.svg?v=a419e695c9" alt="Aman Jangra's GitHub contribution chart" width="100%" />
-</div>
-
-<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/github-snake-dark.svg?v=af751e4c4e" />
     <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/github-snake.svg?v=573bcb1b4b" />
