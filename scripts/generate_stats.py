@@ -1,9 +1,10 @@
-﻿import json
+﻿import datetime
+import html
+import json
 import os
 import sys
-import datetime
-import urllib.request
 import urllib.error
+import urllib.request
 
 USERNAME = os.environ.get("GITHUB_USERNAME", "amanjangrawork-lab")
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
@@ -134,7 +135,10 @@ def compute_streaks(days):
 def make_svg(years, current, longest):
     years_sorted = sorted(years.items())
     total_all = sum(v for _, v in years_sorted)
-    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    # Use a daily date (not a minute-level timestamp) so the SVG hash only changes
+    # when contribution data actually changes, avoiding unnecessary cache-bust commits.
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+    safe_username = html.escape(USERNAME, quote=True)
 
     # layout
     width = 800
@@ -177,7 +181,7 @@ def make_svg(years, current, longest):
     streak_boxes += box(boxes_x + box_w + gap, stats_block_y, "Longest Streak", longest, "days")
     streak_boxes += box(boxes_x + (box_w + gap) * 2, stats_block_y, "Total (all years)", total_all, "contributions")
 
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="GitHub stats for {USERNAME}">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="GitHub stats for {safe_username}">
   <defs>
     <style>
       .bg {{ fill: #0d1117; }}
@@ -195,7 +199,7 @@ def make_svg(years, current, longest):
   <rect x="0.5" y="0.5" width="{width-1}" height="{height-1}" rx="16" fill="none" stroke="#30363d"/>
 
   <text x="{pad}" y="{pad+28}" class="title">GitHub Stats</text>
-  <text x="{pad}" y="{pad+50}" class="sub">@{USERNAME} · auto-updated · {now}</text>
+  <text x="{pad}" y="{pad+50}" class="sub">@{safe_username} · auto-updated · {now}</text>
 
   <text x="{pad}" y="{pad+header_h+10}" class="section">Total contributions per year</text>
   {''.join(year_rows)}
@@ -212,6 +216,7 @@ def main():
     except Exception as e:
         print(f"GitHub API fetch failed: {e}", file=sys.stderr)
     if not data or not data.get("days"):
+        print("GitHub API unavailable; falling back to public contributions API", file=sys.stderr)
         try:
             data = fetch_from_public()
         except Exception as e:

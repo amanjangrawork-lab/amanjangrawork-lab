@@ -1,7 +1,7 @@
 ﻿import hashlib
 import os
+import re
 import subprocess
-import sys
 
 README = "README.md"
 BASE = "https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/"
@@ -21,9 +21,9 @@ for name, path in ASSETS.items():
     with open(path, "rb") as f:
         version = hashlib.sha256(f.read()).hexdigest()[:10]
     url = BASE + name
-    # replace existing URL or URL with ?v=... param
-    pattern = re_escape = url.replace(".", r"\.") + r"(\?v=[a-f0-9]+)?"
-    import re
+    # Match the bare URL or the URL with an existing ?v=... cache-busting param,
+    # ensuring we stop at a URL boundary.
+    pattern = re.escape(url) + r"(?:\?v=[a-f0-9]+)?(?=\s|[\"'<>]|$)"
     content = re.sub(pattern, url + "?v=" + version, content)
 
 if content != original:
@@ -33,8 +33,7 @@ if content != original:
     subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
     subprocess.run(["git", "add", README], check=True)
     subprocess.run(["git", "commit", "-m", "chore: refresh asset cache versions"], check=True)
-    subprocess.run(["git", "push", "origin", "HEAD:main"], check=True)
+    subprocess.run(["git", "push"], check=True)
     print("Updated cache-busting versions in README")
 else:
     print("No cache version changes")
-
