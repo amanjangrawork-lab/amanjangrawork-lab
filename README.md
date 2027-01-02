@@ -32,9 +32,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/github-snake-dark.svg?v=71bf31fe3c" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/github-snake.svg?v=deb736551f" />
-    <img alt="GitHub contribution snake animation" src="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/github-snake-dark.svg?v=71bf31fe3c" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/github-snake-dark.svg?v=54ad013aac" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/github-snake.svg?v=16a3b7edc3" />
+    <img alt="GitHub contribution snake animation" src="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/github-snake-dark.svg?v=54ad013aac" />
   </picture>
 </div>
 
@@ -43,7 +43,7 @@
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/stats.svg?v=e96ee0c58c" alt="Aman Jangra's GitHub stats" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/amanjangrawork-lab/amanjangrawork-lab@output/stats.svg?v=3139a32106" alt="Aman Jangra's GitHub stats" width="100%" />
 </div>
 
 <sub align="center">Auto-updated every 30 minutes (current/longest streak + total contributions per year, Jan 1-Dec 31).</sub>
